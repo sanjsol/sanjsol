@@ -3,7 +3,7 @@
 <p></br>Head of Backend & Data at <a href="https://twitter.com/project0">Project Ø</a><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></br>Member at <a href="https://twitter.com/SuperteamBR">Superteam Brazil</a>   <img src="https://media.licdn.com/dms/image/v2/D4D0BAQHquT_Te9EFGw/company-logo_200_200/company-logo_200_200/0/1705607861180/superteam_brazil_logo?e=2147483647&v=beta&t=O4-DvSy-hnIACIQXq_k6VbYW_ShZ67mKV_uPdTwJs2Y" width="20"> 
 </em></p>
 
-[![Twitter: sanj_sol](https://img.shields.io/twitter/follow/sanj_sol?style=social)](https://twitter.com/sanj_sol)
+[![Twitter: sanj_sol](https://img.shields.io/twitter/follow/sanjsol?style=social)](https://twitter.com/sanjsol)
 [![Linkedin: vitor-kretiska](https://img.shields.io/badge/vitorkretiska-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/vitor-kretiska/)](https://www.linkedin.com/in/vitor-kretiska/)
 [![GitHub Sanj](https://img.shields.io/github/followers/sanjsol?label=follow&style=social)](https://github.com/sanjsol)
 
